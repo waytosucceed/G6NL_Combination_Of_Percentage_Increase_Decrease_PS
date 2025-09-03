@@ -1,0 +1,177 @@
+{
+  "heading": "Combination Of Percentage Increase And Decrease",
+  "topics": [
+    {
+        "heading": "Combination Of Percentage Increase And Decrease",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["<b>Increase $180 by 15% and then increase the result by 10%.</b><div style='display:flex; gap:2%'><div style='width:48%'> <b>Student 1 writes:</b><br><p style='font-size:1.8rem'>15% of 180 = 27<br> 10% of 180 = 18<br> Total increase = 45<br> Final amount = 180 + 45 = 225.</p></div><div style='width:48%'><b>Student 2 writes:</b><br><p style='font-size:1.8rem'> 15% of 180 = 27<br> 180 + 27 = 207<br> Then 10% of 207 = 20.7<br> Final amount = 207 + 20.7 = 227.7</p></div></div><b>Who is correct?</b>"],
+    "options": [
+      { "text": "Student 1 is correct" },
+      { "text": "Student 2 is correct" },
+      { "text": "Both are correct" },
+      { "text": "Both are wrong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["<b>Increase 90 kg by 20% and then increase the result by 15%.</b><div style='display:flex; gap:2%'><div style='width:48%'> <b>Student 1 writes:</b><br><p style='font-size:1.8rem'>20% of 90 = 18<br> 90 + 18 = 108<br> Then 15% of 108 = 16.2<br> Final amount = 124.2 kg.</p></div><div style='width:48%'><b>Student 2 writes:</b><br><p style='font-size:1.8rem'>20% of 90 = 18<br> 15% of 90 = 13.5<br> Total increase = 31.5<br> Final = 90 + 31.5 = 121.5. </p></div></div><b>Who is correct?</b>"],
+    "options": [
+      { "text": "Student 1 is correct" },
+      { "text": "Student 2 is correct" },
+      { "text": "Both are correct" },
+      { "text": "Both are wrong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["<b>Decrease 750 m by 30% and then decrease the result by 10%.</b><div style='display:flex; gap:2%'><div style='width:48%'> <b>Student 1 writes:</b><br><p style='font-size:1.8rem'>30% of 750 = 225<br> 750 − 225 = 525<br> Then 10% of 525 = 52.5<br> Final amount = 472.5.</p></div><div style='width:48%'><b>Student 2 writes:</b><br><p style='font-size:1.8rem'>30% of 750 = 225<br> 10% of 750 = 75<br> Total decrease = 300<br> Final = 750 − 300 = 450. </p></div></div><b>Who is correct?</b>"],
+    "options": [
+      { "text": "Student 1 is correct" },
+      { "text": "Student 2 is correct" },
+      { "text": "Both are correct" },
+      { "text": "Both are wrong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["<b>Decrease 600 L by 20% and then decrease the result by 15%.</b><div style='display:flex; gap:2%'><div style='width:48%'> <b>Student 1 writes:</b><br><p style='font-size:1.8rem'>20% of 600 = 120<br> 15% of 600 = 90<br> Total decrease = 210<br> Final = 600 − 210 = 390 L.</p></div><div style='width:48%'><b>Student 2 writes:</b><br><p style='font-size:1.8rem'>20% of 600 = 120<br> left = 480<br> Then 15% of 480 = 72<br> Final amount = 408 L. </p></div></div><b>Who is correct?</b>"],
+    "options": [
+      { "text": "Student 1 is correct" },
+      { "text": "Student 2 is correct" },
+      { "text": "Both are correct" },
+      { "text": "Both are wrong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Increase $240 by 20% and then decrease the result by 25%."],
+    "options": [
+      { "text": "$180" },
+      { "text": "$216" },
+      { "text": "$210" },
+      { "text": "$220" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Increase 400 L by 15% and then reduce the result by 10%."],
+    "options": [
+      { "text": "390 L" },
+      { "text": "396 L" },
+      { "text": "400 L" },
+      { "text": "414 L" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Take away 15% from 80 kg and then increase the result by 20%."],
+    "options": [
+      { "text": "76 kg" },
+      { "text": "78 kg" },
+      { "text": "81.6 kg" },
+      { "text": "82.6 kg" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Take away 10% from $900 and then increase the result by 15%."],
+    "options": [
+      { "text": "$920" },
+      { "text": "$925" },
+      { "text": "$931.5" },
+      { "text": "$940" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Sara increases a number 200 by 20% and then by another 10%. She says the total increase is 30%, so the result is 260. Is Sara correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No, the correct result is 264" },
+      { "text": "No, the correct result is 240" },
+      { "text": "No, the correct result is 270" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["John increases 120 by 15% and then decreases it by 15%. He claims the result is still 120. Which is correct?"],
+    "options": [
+      { "text": "John is correct" },
+      { "text": "John is wrong, result = 117.3" },
+      { "text": "John is wrong, result = 119" },
+      { "text": "John is wrong, result = 115" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A bag of oranges weighs 60 kg. Its weight is raised by 10%, and then boosted again by 25%. What is the new weight?"],
+    "options": [
+      { "text": "82.5 kg" },
+      { "text": "75 kg" },
+      { "text": "76 kg" },
+      { "text": "80 kg" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["A student’s test score was 50 marks. His teacher adds 40% extra for a project, and then adds another 10% more. What is the final score?"],
+    "options": [
+      { "text": "70" },
+      { "text": "75" },
+      { "text": "77" },
+      { "text": "77.5" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["A basket contains 600 bananas. First, 15% go bad, and then another 10% of the remaining also get spoiled. How many are left?"],
+    "options": [
+      { "text": "450" },
+      { "text": "460" },
+      { "text": "459" },
+      { "text": "480" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Marks in the subject were 200. They were first decreased by 20% for cheating and then again reduced by 25% for late submission. What are the final marks?"],
+    "options": [
+      { "text": "120" },
+      { "text": "125" },
+      { "text": "128" },
+      { "text": "135" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["The weight of a watermelon is 80 kg. It is first cut down by 25% and then later raised by 10%. What is the final weight?"],
+    "options": [
+      { "text": "66 kg" },
+      { "text": "65 kg" },
+      { "text": "70 kg" },
+      { "text": "72 kg" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      }
+  ]
+}
